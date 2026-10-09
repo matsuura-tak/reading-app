@@ -11,3 +11,4 @@
 ## 記録
 - 組織を導入した。最初の機能は Takuma が /feature で始める。
 - 2026-10-09 001-core-experience 開始 ブランチ feat/001-core-experience を作った。G0 に向けて pdm が PRD を書く
+- 2026-10-09 001-core-experience G0 Takuma待ち 判定 r1 は verifier FAIL、tech-lead PASS（要修正8）。PRD を直す前に、方向（声の栞か）と計測、バックアップ、最低 iOS、実機などを決めてほしい（docs/reviews/001-core-experience-G0-verifier-r1.md、docs/reviews/001-core-experience-G0-tech-lead-r1.md）
