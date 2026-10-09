@@ -10,3 +10,4 @@
 
 ## 記録
 - 組織を導入した。最初の機能は Takuma が /feature で始める。
+- 2026-10-09 001-core-experience 開始 ブランチ feat/001-core-experience を作った。G0 に向けて pdm が PRD を書く
