@@ -14,3 +14,4 @@
 - 2026-10-09 001-core-experience G0 Takuma待ち 判定 r1 は verifier FAIL、tech-lead PASS（要修正8）。PRD を直す前に、方向（声の栞か）と計測、バックアップ、最低 iOS、実機などを決めてほしい（docs/reviews/001-core-experience-G0-verifier-r1.md、docs/reviews/001-core-experience-G0-tech-lead-r1.md）
 - 2026-10-09 001-core-experience G0 差し戻し Takuma の返事「発想は悪くないが実用性があまりない。手軽で楽に使えることが日常に使われる上での価値」。pdm に方向を出し直させる（第1部と候補3つだけ）
 - 2026-10-09 001-core-experience G0 Takuma待ち pdm が方向を出し直した（候補 A あらすじ栞／B すきま連載／C となりの本棚、推奨 A）。どれにするか選んでほしい（docs/prd/001-core-experience.md の 8 と付録 A）
+- 2026-10-10 001-core-experience G0 方向を決めた Takuma の返事「Aの案でいくとして情報をよりユニークなアニメーションとかで可視化できたら良さそうですよね。キャラクターが出てくるや内容に沿った簡単なアニメーションが入るとわかりやすくなりそうで子供とかも使いやすそう。なんならこの方向も合わせて検討し改めて最高の施策案を検討してほしい」。tech-lead に見せ方の実現性を調べさせ、pdm に案を練り直させる
