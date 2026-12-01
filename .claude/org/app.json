@@ -1,5 +1,5 @@
 {
-  "org_version": "0.2.0",
+  "org_version": "0.5.0",
   "app_name": "読書アプリ",
   "idea": "読む時間そのものが美しくなる、デザイン賞を狙う読書アプリ",
   "owner": "matsuura-tak",
@@ -14,11 +14,15 @@
     "acceptance_tests": [
       "ios/AcceptanceTests/",
       "backend/tests/acceptance/"
-    ]
+    ],
+    "web": "web/"
   },
   "commands": {
     "ios_build": "make ios-build",
     "ios_test": "make ios-test",
-    "backend_test": ""
-  }
+    "backend_test": "",
+    "web_build": "",
+    "web_test": ""
+  },
+  "approvals": "each"
 }
